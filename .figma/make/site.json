@@ -1,0 +1,10 @@
+{
+  "description": "Discover workplace training, professional development programmes, seminars and conventions, and connect with Elevate Edge for bookings or tailored corporate training.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
