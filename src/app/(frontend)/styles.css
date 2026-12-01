@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-manrope), sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: var(--font-manrope), sans-serif;
+  }
+  ::selection {
+    background: #d6ba77;
+    color: #071d2e;
+  }
+}
+
+@layer components {
+  .eyebrow {
+    @apply text-[11px] font-extrabold uppercase tracking-[0.22em] text-[#07979a];
+  }
+  .section-title {
+    @apply text-3xl font-semibold tracking-[-0.04em] text-[#071d2e] sm:text-4xl lg:text-5xl;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-[#07979a] px-6 py-3.5 text-sm font-extrabold text-white transition duration-300 hover:-translate-y-0.5 hover:bg-[#067f82] hover:shadow-lg;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-[#102d3d]/20 px-6 py-3.5 text-sm font-extrabold text-[#071d2e] transition duration-300 hover:-translate-y-0.5 hover:border-[#07979a] hover:text-[#07979a];
+  }
+  .field {
+    @apply w-full rounded-xl border border-[#102d3d]/15 bg-white px-4 py-3.5 text-sm outline-none transition placeholder:text-[#60717c]/60 focus:border-[#07979a] focus:ring-4 focus:ring-[#07979a]/10;
+  }
+  .panel {
+    @apply rounded-[1.5rem] border border-[#102d3d]/10 bg-white shadow-[0_20px_60px_rgba(7,29,46,0.07)];
+  }
+}
+
+.figma-custom-code-fragment {
+  display: contents;
+}
+
+.figma-bypass-link {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 2147483647;
+  transform: translateY(-150%);
+  border-radius: 6px;
+  background: #111827;
+  color: #fff;
+  padding: 8px 12px;
+  font: 600 14px/1.2 system-ui, sans-serif;
+  text-decoration: none;
+}
+
+.figma-bypass-link:focus {
+  transform: translateY(0);
+}
